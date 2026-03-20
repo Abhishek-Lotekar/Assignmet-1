@@ -1,0 +1,281 @@
+
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .heading{
+            /* border: 2px solid black; */
+            height: 7vh;
+            width: 100vw;
+            display: flex;
+            justify-content: space-between;    
+        }
+        .sub-head-1{
+            /* border: 2px solid black; */
+            height: 100vh;
+            width: 100vw;
+            padding-left: 5%; 
+            padding-top: 1%;
+            box-sizing: border-box;         
+        }
+        .sub-head-2{
+            /* border: 2px solid black; */
+            height: 100vh;
+            width: 14vw;
+            padding-top: 1%;
+            text-align: center;
+            box-sizing: border-box;        
+        }       
+        .sub-head-3{
+            /* border: 1px solid black; */
+            height: 100%;
+            width: 14%;
+             padding-top: 1%;
+            text-align: center;
+            box-sizing: border-box;          
+        }
+        .sub-head-4{
+            /* border: 2px solid black; */
+            height: 100%;
+            width: 14%;
+            padding-top: 1%;
+            text-align: center;
+            box-sizing: border-box;          
+            background-color: black;
+            color: aliceblue;
+        }
+        .big-box{
+            /* border: 1px solid black; */
+            height: 100%;
+            width: 100%;
+            box-sizing: border-box;
+       }
+       .main-box{
+            border: 1px solid black;
+            height: 100vh;
+            width: 100vw;
+            background-image: url(backgroundimage.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            box-sizing: border-box; 
+       }
+        .page-one-text{
+            /* border: 2px solid red; */
+            text-align: center;
+            font-size: 220%;
+            color:white;
+            margin-top: 20%;
+        }
+        .page-2{
+            /* border: 2px solid red; */
+            height:200vh;
+        }
+        .middle-box{
+            /* border: 2px solid green; */
+            height: 60%;
+            margin: 4% 4% 4% 4%;
+        }
+        .Gallary{
+            /* border: 2px solid black; */
+            height: 30%;
+            background-color: #F7F7F7;
+            padding-top: 3%;
+        }
+        .name-1{
+            /* border: 2px solid red; */
+            height: 7%;
+            width: 10%;
+            margin-top: 2%;
+            margin-left: 2%;
+            margin-right: 2%;           
+        }
+        .name-2{
+            /* border: 2px solid yellow; */
+            height: 22%;
+            width: 60%;
+            font: EB Garamond;
+            font-size: 250%;
+            margin-left: 2%;
+            margin-right: 2%;
+            margin-top: 2%;           
+        }
+        .anchor{
+            /* border: 2px solid rebeccapurple; */
+            height: 22%;
+            width: 35%;
+            margin-left: 2%;
+            margin-right: 2%;
+            margin-top: 1%;
+            font-size:250%;
+            text-decoration: underline;
+            color: rgb(134, 233, 255);         
+        }
+        .image-box{
+            /* border: 2px solid blueviolet; */
+            height: 57%;
+            margin-top: 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;            
+        }
+        .image-1{
+            /* border: 2px solid red; */
+            object-fit: cover;
+            height: 60%;
+            width: 22%;
+            margin-top: 3%;
+            margin-bottom:4%;
+            background-color: #4A362D;           
+        }
+        .image-box-1{
+            height:65%;
+            width:65%;
+            margin-left: 15%;
+            margin-top: 15%;
+        }
+         .image-1-text{
+            /* border: 2px solid red; */
+            height: 10%;
+            width: 100%;
+            margin-top: 22%;
+        }       
+        .image-2{
+            /* border: 2px solid red; */
+            height: 38%;
+            width: 13%;       
+        }       
+        .image-box-2{
+            height: 100%;
+            width: 100%;
+        }
+        .image-2-text{
+            /* border: 2px solid red; */
+            height: 30%;
+            width:100%;
+            margin-top: 6%;
+        }
+        .image-3{
+            /* border: 2px solid red; */
+            height: 50%;
+            width: 17%;
+        }
+        .image-box-3{
+            height: 100%;
+            width:100%;
+        }
+        .image-3-text{
+            /* border: 1px solid red; */
+            height: 15%;
+            width: 100%;
+            margin-top: 4%;
+        }
+        .image-4{
+            /* border: 2px solid red; */
+            height: 80%;
+            width:25%;
+        }
+        .image-box-4{
+            height:100%;
+            width:100%;
+        }
+        .image-4-text{
+            /* border: 1px solid black; */
+            width: 100%;
+            height: 7%;
+            margin-top: 3%;
+        }
+        .page-1-text-1{
+            /* border: 2px solid brown; */
+            height: 30%;
+            width: 70%;
+            margin-left: 4%;
+            margin-top: 4%;
+            padding-top: 1%;
+      }
+        .small-text{
+            /* border: 2px solid hotpink; */
+            height: 10%;
+            width: 10%;           
+        }
+        .big-text{
+            /* border: 2px solid gold; */
+            height: 45%;
+            margin-top: 2%;
+        }
+        #upper-text{
+            font: EB Garamond;
+            font-size: 270%;
+        }
+      .last-image{
+            border: 1px solid black;
+            height: 50%;
+            background-image: url(backgroundimage2.jpg);
+            background-repeat: no-repeat;
+            background-size:cover; 
+            box-sizing: border-box;   
+      }
+      .image-div{
+            /* border: 2px solid white; */
+            height: 30%;
+            margin: 4% 4% 4% 4%;
+      }
+      .image-text-1{
+            /* border: 2px solid yellow; */
+            height:13%;
+            color:white;
+      }
+      .image-text-2{
+            /* border: 2px solid yellow; */
+            height:30%;
+            margin-top: 2%;
+            font-size: 250%;
+            color:white;
+      }
+      .button{
+            margin-top: 1%;
+            height: 25%;
+            width: 7%;
+            border-radius: 25px;   
+      }
+      .last-box{
+            border: 1px solid black;
+            height: 15%;
+            background-color: black;
+      }
+      .inner-box{
+            border: 1px solid rgb(0, 0, 0);
+            height: 80%;
+            margin-top:1%;
+            margin-bottom: 1%;
+      }
+    .text-1{
+            /* border: 2px solid blue; */
+            height:10%;
+            width: 20%;
+            margin-top: 1%;
+            margin-left: 2%;
+            color: #F7F7F7;       
+    }
+    .text-2{
+            /* border: 2px solid rgb(213, 209, 209); */
+            height: 10%;
+            margin: 1% 1% 2% 2%;
+            color: #F7F7F7;
+    }
+    .last-text-1{
+            /* border: 2px solid orange; */
+            height: 100%;
+            margin-right: 50%;        
+    }
+    .last-text-2{
+            /* border: 2px solid orange; */
+            height: 100%;
+            margin-top: 1%;
+            margin-right: 60%;
+    }
+    .last-text-3{
+            /* border: 2px solid orange; */
+            height: 100%;
+            margin-top: 1%;
+            margin-right: 60%;
+    }
